@@ -48,4 +48,4 @@ I used Power Query to transform the data into a star schema.:
 
 ## Setup & Local Path Note
 
-The Power Query scripts currently reference a local file path (`C:\Users\Hassa\Downloads\Portfolio - Amazon.csv`). To refresh the dataset on another machine, place the CSV locally, open **Transform Data** in Power BI Desktop, and update the `Source` step file path (or bind it to a Power BI parameter)[cite: 1].
+The Power Query scripts currently reference a local file path (`C:\Users\Hassa\Downloads\Portfolio - Amazon.csv`). To refresh the dataset on another machine, place the CSV locally, open **Transform Data** in Power BI Desktop, and update the `Source` step file path (or bind it to a Power BI parameter).
